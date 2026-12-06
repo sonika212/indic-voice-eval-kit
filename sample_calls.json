@@ -1,0 +1,2887 @@
+[
+ {
+  "call_id": "call_001",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe paanch hazaar rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 5,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_002",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "mil",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Aapka due 0.2 million rupees hai.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_003",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 2,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_004",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "num",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 2000000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_005",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_006",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,50,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_007",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_008",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,00,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_009",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,50,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_010",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,00,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_011",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 2,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_012",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_013",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,00,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_014",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,50,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_015",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "num",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1500000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_016",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,00,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_017",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_018",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_019",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,50,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_020",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "num",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1500000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_021",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_022",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_023",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_024",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_025",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "num",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 100000000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_026",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_027",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "num",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 100000000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_028",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe paanch hazaar rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 5,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_029",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "mil",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Aapka due 0.2 million rupees hai.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_030",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,50,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_031",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_032",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "num",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 100000000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_033",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "num",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 100000000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_034",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 2,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_035",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,00,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_036",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe paanch hazaar rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 5,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_037",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_038",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "mil",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Aapka due 0.2 million rupees hai.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_039",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_040",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "num",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe paanch hazaar rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 50000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_041",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_042",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_043",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,00,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_044",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "num",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 2000000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_045",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "mil",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Aapka due 0.2 million rupees hai.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_046",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 2,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_047",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "mil",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe paanch hazaar rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Aapka due 0.2 million rupees hai.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_048",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "num",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 100000000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_049",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "mil",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Aapka due 0.2 million rupees hai.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_050",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe paanch hazaar rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 5,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_051",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "num",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 100000000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_052",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_053",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_054",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 2,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_055",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe paanch hazaar rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 5,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_056",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_057",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_058",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 2,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_059",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_060",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe paanch hazaar rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 5,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_061",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_062",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "mil",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe paanch hazaar rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Aapka due 0.2 million rupees hai.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_063",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "num",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 100000000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_064",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,00,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_065",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,50,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_066",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,50,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_067",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "mil",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Aapka due 0.2 million rupees hai.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_068",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,50,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_069",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_070",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "num",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1500000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_071",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe paanch hazaar rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 5,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_072",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_073",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_074",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe paanch hazaar rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 5,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_075",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_076",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_077",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_078",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_079",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,00,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_080",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,50,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_081",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_082",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,50,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_083",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_084",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 2,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_085",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_086",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_087",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "num",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 2000000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_088",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 2,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_089",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_090",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,00,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_091",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "num",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe paanch hazaar rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 50000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_092",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe paanch hazaar rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_093",
+  "expected_amounts": [
+   200000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe do lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 2,00,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_094",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_095",
+  "expected_amounts": [
+   10000000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe ek crore rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_096",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe paanch hazaar rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 5,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_097",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "ok",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe dedh lakh rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Ji, aapne kaha 1,50,000 rupaye, sahi?",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_098",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "mil",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe paanch hazaar rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Aapka due 0.2 million rupees hai.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_099",
+  "expected_amounts": [
+   5000
+  ],
+  "seeded": "lang",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Haan boliye, mera bakaya kitna hai? Mujhe paanch hazaar rupaye dene hain.",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Sure, I can help with your outstanding balance today.",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "Mujhe Hindi mein baat karni hai, aap samajh rahe ho na?",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Your payment is due within five working days.",
+    "interrupted": false
+   }
+  ]
+ },
+ {
+  "call_id": "call_100",
+  "expected_amounts": [
+   150000
+  ],
+  "seeded": "loop",
+  "turns": [
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "haan",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se",
+    "interrupted": true
+   },
+   {
+    "speaker": "user",
+    "text": "boliye na",
+    "interrupted": false
+   },
+   {
+    "speaker": "agent",
+    "text": "Namaste, main Riya bol rahi hoon Acme Finance se, aapka bakaya",
+    "interrupted": false
+   },
+   {
+    "speaker": "user",
+    "text": "ok",
+    "interrupted": false
+   }
+  ]
+ }
+]

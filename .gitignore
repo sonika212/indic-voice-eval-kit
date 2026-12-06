@@ -1,0 +1,28 @@
+# Virtual Environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets & API Keys
+.env
+.env.*
+
+# Client Data, Audio & Label Exports (Strict Privacy / DPDP Protection)
+client_logs/
+raw_audio/
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*client*.json
+*client*.jsonl
+*redacted*.json
+*redacted*.jsonl
+golden_dataset.*
+*.csv
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+.vscode/

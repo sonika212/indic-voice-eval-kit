@@ -1,0 +1,21 @@
+# Run: npx promptfoo@latest eval -c promptfoo.yaml --no-cache   then: npx promptfoo@latest view
+# Zero cost: the "echo" provider returns each transcript unchanged, so assertions grade
+# recorded calls. To test a live agent later, swap the provider for your client's endpoint.
+description: Indic voice-agent reliability checks
+prompts:
+  - "{{transcript}}"
+providers:
+  - id: echo
+defaultTest:
+  assert:
+    - type: python
+      value: file://assertions.py:check_code_switching
+      metric: code_switch_break
+    - type: python
+      value: file://assertions.py:check_number_currency
+      metric: number_currency_error
+    - type: python
+      value: file://assertions.py:check_barge_in_loops
+      metric: barge_in_loop
+tests:
+  - file://promptfoo_tests.json        # exported by label_app.py
